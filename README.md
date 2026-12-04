@@ -1,0 +1,1 @@
+# seongge-desktop-releases
